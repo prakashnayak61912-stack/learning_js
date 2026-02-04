@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- Example 1 -->
+<h1>Change text using Dom</h1>
+<h1 id="title">old heading</h1>
+<button onclick="changeText()"> click</button>
+<script>
+    function changeText() {
+        document.getElementById('title').innerHTML = "new heading";
+    }
+</script>
+<!-- Example 2 -->
+<h1>change text color</h1>
+<h1 id="color">prakash</h1>
+<button onclick="changeColor()"> click</button>
+<script>
+    function changeColor() {
+        document.getElementById('color').style.color = "red";
+    }
+</script>
+<!-- Example 3 -->
+<h1>Change Image</h1>
+<img src="img/apple log.jpeg" id="img">
+<button onclick="changeImg()">click</button>
+<script>
+    function changeImg() {
+        document.getElementById('img').src = "img/BMW-Car-Services.jpg";
+    }
+</script>
+<!-- Example 4 -->
+<h1>Input from user</h1>
+<input type="text" id="nameInput" placeholder="Enter name" />
+<button onclick="showName()">submit</button>
+<h1 id="output"></h1>
+<script>
+    function showName() {
+        let name = document.getElementById('nameInput').value;
+        document.getElementById('output').innerHTML = 'hello welcome' + name;
+
+    }
+</script>
+<!-- Example 5 -->
+<h1>Delete line</h1>
+<p>A paragraph is a self-contained unit of writing, made of one or more sentences, that develops a single idea or topic,
+    making text organized and easier to read by breaking it into logical sections, often starting on a new line or with
+    an indent, and typically containing a topic sentence with supporting details and a conclusion. Paragraphs serve as
+    building blocks, guiding readers through an author's thoughts by showing shifts in focus, time, or perspective, and
+    are crucial for structuring essays,</p>
+<button onclick="removerPara()"> Remove</button>
+<script>
+    function removerPara() {
+        document.getElementById('deleteMe').remove();
+    }
+</script>
+<!-- Example 6 -->
+<p id="para1">change my font size</p>
+<button onclick="increase()"> + </button>
+<button onclick="decrease()"> - </button>
+<script>
+    function increase() {
+        size++;
+        document.getElementById('para1').style.fontSize = size + 'px';
+    }
+    function decrease() {
+        size--;
+        document.getElementById('para1').style.fontSize = size + 'px';
+    }
+</script>
+<!-- Example 7 -->
+ <button onclick="toggleTheme()"> Toggle Theme</button>
+ <h2>Welcome to website</h2>
+ <p>A paragraph is a self-contained unit of writing, made of one or more sentences, that develops a single idea or topic,
+    making text organized and easier to read by breaking it into logical sections, often starting on a new line or with
+    an indent, and typically containing a topic sentence with supporting details and a conclusion. Paragraphs serve as
+    building blocks, guiding readers through an author's thoughts by showing shifts in focus, time, or perspective, and
+    are crucial for structuring essays</p>
+    <style>
+        body{
+            background-color: white;
+            color: black;
+        }
+        .dark-mode{
+            background-color: black;
+            color: white;
+        }
+    </style>
+    <script>
+        const toggleTheme = () => document.body.classList.toggle("dark-mode");
+    </script>
+<body>
+</body>
+
+</html>

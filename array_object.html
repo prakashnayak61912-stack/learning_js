@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table.tr.td{
+            border: 2px solid gray;
+            padding: 10px;
+        }
+        th{
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        var employee = [{ name: 'Yogesh', age: 21, address: 'Mumbai' },
+        { name: 'mahesh', age: 22, address: 'Pune' },
+        { name: 'sagar', age: 21, address: 'Odisha' },
+        { name: 'payal', age: 20, address: 'Hydrabad'},
+        { name: 'Sahil', age: 21, address: 'Delhi' },
+        { name: 'Gnesh', age: 21, address: 'Goa' },
+        ]
+        document.write("<h2> Employee Detals</h2>");
+        document.write("<table>");
+             document.write("<tr>");
+             document.write("<th>Name</th>");
+             document.write("<th>Age</th>");
+             document.write("<th>Address</th>");
+             document.write("</tr>");
+
+             for(let i=0; i< employee.length; i++){
+                
+             document.write("<tr>");
+                document.write("<td>" + employee[i].name + "</td>");
+                document.write("<td>" + employee[i].age + "</td>");
+                document.write("<td>" + employee[i].address + "</td>")
+
+             }
+             document.write("</table>");
+                
+
+                 
+    </script>
+</body>
+
+</html>
