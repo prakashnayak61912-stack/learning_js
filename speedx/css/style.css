@@ -1,0 +1,643 @@
+/* =============================
+   GLOBAL RESET & BASE
+============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f6f7fb;
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 70px 0;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+/* =============================
+   NAVBAR
+============================= */
+.navbar {
+    padding: 12px 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 22px;
+}
+
+.logo_img {
+    border-radius: 8px;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 6px;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background: #ffc107;
+    color: #000 !important;
+}
+
+/* =============================
+   BUTTONS
+============================= */
+.btn_shadow {
+    padding: 10px 26px;
+    font-weight: 600;
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(255,193,7,0.5);
+    transition: all 0.4s ease;
+}
+
+.btn_shadow:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(255,193,7,0.8);
+}
+
+/* =============================
+   SLIDER / HERO
+============================= */
+.slider-img {
+    height: 90vh;
+    object-fit: cover;
+    filter: brightness(85%);
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 15px;
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =============================
+   ABOUT SECTION
+============================= */
+.about_shadow {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+}
+
+.about_shadow:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 50px rgba(0,0,0,0.15);
+}
+
+/* =============================
+   VIDEO SECTION
+============================= */
+.video {
+    text-align: center;
+}
+
+.video video {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* =============================
+   STATS / ACHIEVEMENTS
+============================= */
+.stats-card {
+    background: linear-gradient(145deg, #ffffff, #ededed);
+    border-radius: 20px;
+    padding: 35px 20px;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.stats-card:hover {
+    transform: scale(1.05);
+}
+
+.stats-card i {
+    font-size: 45px;
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+/* =============================
+   SERVICES SECTION
+============================= */
+.card {
+    border: none;
+    border-radius: 22px;
+    overflow: hidden;
+    height: 100%;
+    transition: all 0.4s ease;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.2);
+}
+
+.card-body h4 {
+    font-weight: 700;
+}
+
+.card-body ul {
+    padding-left: 18px;
+}
+
+.card-body ul li {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* =============================
+   FOOTER
+============================= */
+section:last-child {
+    background: #111;
+    color: #ddd;
+    padding-top: 60px;
+}
+
+section:last-child h3 {
+    color: #ffc107;
+}
+
+section:last-child a {
+    color: #ddd;
+}
+
+section:last-child a:hover {
+    color: #ffc107;
+}
+
+.icon_size i {
+    font-size: 22px;
+    margin-right: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.icon_size i:hover {
+    color: #ffc107;
+    transform: scale(1.3);
+}
+
+/* =============================
+   RESPONSIVE DESIGN
+============================= */
+@media (max-width: 992px) {
+    .slider-img {
+        height: 70vh;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 50px 0;
+    }
+
+    .carousel-caption {
+        font-size: 14px;
+        padding: 20px;
+    }
+
+    .stats-card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .slider-img {
+        height: 55vh;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+}
+
+/* =====================
+   GLOBAL STYLE
+===================== */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#f5f7fb;
+    color:#222;
+}
+
+section{
+    padding:70px 0;
+}
+
+h1,h2,h3{
+    font-weight:700;
+}
+
+p{
+    line-height:1.8;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar{
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.navbar-brand{
+    font-size:22px;
+    font-weight:800;
+}
+
+.logo_img{
+    border-radius:8px;
+}
+
+.nav-link{
+    padding:6px 14px;
+    margin:0 6px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    background:#ffc107;
+    color:#000!important;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.content-hero{
+    margin-top:80px;
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url("img/loading_truck.png") center/cover no-repeat;
+    color:#fff;
+}
+
+.content-hero h1{
+    font-size:3rem;
+    color:#ffc107;
+}
+
+.content-hero p{
+    font-size:1.1rem;
+    max-width:700px;
+    margin:auto;
+}
+
+/* =====================
+   CONTACT CARDS
+===================== */
+.about_shadow{
+    background:#fff;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.about_shadow:hover{
+    transform:translateY(-10px);
+    box-shadow:0 30px 60px rgba(0,0,0,0.2);
+}
+
+.stats-card h1 {
+    font-size:45px;
+    color:#ffc107;
+    margin-bottom:10px;
+}
+
+/* =====================
+   MAP SECTION
+===================== */
+iframe{
+    width:100%;
+    height:450px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* =====================
+   SOCIAL MEDIA
+===================== */
+section h2 i{
+    font-size:40px;
+    margin:0 12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+section h2 i:hover{
+    color:#ffc107;
+    transform:scale(1.3);
+}
+
+/* =====================
+   FAQ ACCORDION
+===================== */
+.accordion-item{
+    border:none;
+    margin-bottom:15px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.accordion-button{
+    font-weight:600;
+}
+
+.accordion-button:not(.collapsed){
+    background:#ffc107;
+    color:#000;
+}
+
+/* =====================
+   EMERGENCY SECTION
+===================== */
+.emergency-section{
+    background:linear-gradient(135deg,#ffb703,#ff7b00);
+    padding:80px 20px;
+    text-align:center;
+    color:#fff;
+}
+
+.emergency-card{
+    background:#fff;
+    color:#000;
+    max-width:400px;
+    margin:auto;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(0,0,0,0.3);
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-10px)}
+    100%{transform:translateY(0)}
+}
+
+/* =====================
+   FOOTER
+===================== */
+section:last-child{
+    background:#111;
+    color:#ddd;
+}
+
+section:last-child h3{
+    color:#ffc107;
+}
+
+section:last-child a{
+    color:#ddd;
+}
+
+section:last-child a:hover{
+    color:#ffc107;
+}
+
+.icon_size i{
+    font-size:22px;
+    margin-right:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon_size i:hover{
+    color:#ffc107;
+    transform:scale(1.3);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width:768px){
+    .content-hero h1{
+        font-size:2.2rem;
+    }
+
+    section{
+        padding:50px 15px;
+    }
+}
+
+@media(max-width:576px){
+    .navbar-brand{
+        font-size:18px;
+    }
+
+    section h2 i{
+        font-size:32px;
+    }
+}
+.heading{
+    text-align: center;
+    color: #111;
+}
+.icon-color{
+    text-align: center;
+    font-size: 50px;
+    padding: 10px;
+    color:red;
+}
+/*Booking From*/
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f6f6f6;
+  margin: 0;
+  padding: 30px;
+}
+
+.page-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* FORM SECTION */
+.form-section {
+  flex: 2;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.form-section h2 {
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* FEATURES SECTION */
+.features-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.feature-card {
+  background: #5be64a;
+  padding: 25px 20px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.feature-card h3 {
+  margin: 12px 0 8px;
+  color: #0a1b3d;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #0a1b3d;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  background: #f4a300;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 26px;
+}
+select, textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+}
+
+/* BOOK BUTTON */
+.book-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(to right, #2b7cff, #16b37f);
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.book-btn:hover {
+  opacity: 0.9;
+}
+
+/* CALL CARD */
+.call-card {
+  background: linear-gradient(to bottom, #ff9f50, #ff7b6d);
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.call-card h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.call-card p {
+  margin-bottom: 20px;
+}
+
+.call-btn,
+.whatsapp-btn {
+  display: block;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 30px;
+  margin: 10px auto;
+  width: 80%;
+  font-weight: bold;
+}
+
+

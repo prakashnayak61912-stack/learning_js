@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header Section Start -->
+    <header>
+        <section>
+            <nav class="navbar navbar-expand-md bg-dark fixed-top" data-bs-theme="light">
+                <div class="container-fluid ">
+                    <a class="navbar-brand" href="#">
+                        <img src="img/truck.jpeg" alt="Logo" width="60" height="50"
+                            class="d-inline-block align-text-top img-fluid logo_img">
+                        SPEEDX_24
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+                            <li class="nav-item ">
+                                <a class="nav-link " aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link hover" href="services.html">Sarvices</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active  bg-warning  shadow text-dark rounded active"
+                                    href="booking.html">Book Now</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Gallery
+                                </a>
+                                <ul class="dropdown-menu bg-warning border border-white">
+                                    <li><a class="dropdown-item text-dark" href="#">Phota</a></li>
+                                    <li><a class="dropdown-item text-dark border-top border-white" href="#">Video</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+
+                        <button type="button" class="btn btn_shadow me-4 btn-warning" data-bs-toggle="modal"
+                            data-bs-target="#donatemodal">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </section>
+    </header>
+    <!-- Header Section end -->
+
+    <!-- Contact Hero Start -->
+    <section class="content-hero mt-5">
+        <h1>BOOK YOUR ORDER WITH SPEEDX_24</h1>
+        <p>Fast • Reliable • Pan India Transportation</p>
+    </section>
+    <!-- Contact Hero Start -->
+
+    <!-- Quick Booking From Start -->
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Quick Booking</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <div class="page-container mt-4">
+
+            <!-- LEFT FORM -->
+            <div class="form-section">
+                <h2>Sender Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>Contact Number *</label>
+                        <input type="tel">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email">
+                </div>
+
+                <div class="form-group">
+                    <label>Pickup PIN Code *</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Pickup Location *</label>
+                    <input type="text">
+                </div>
+
+                <h2>Delivery Details</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Receiver's Name *</label>
+                        <input type="text">
+                    </div>
+                    <div class="form-group">
+                        <label>Receiver's Contact Number *</label>
+                        <input type="tel">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Delivery PIN Code *</label>
+                    <input type="text">
+                </div>
+
+                <div class="form-group">
+                    <label>Delivery Location *</label>
+                    <input type="text">
+                </div>
+                <h2>Service Details</h2>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Pickup Date *</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Type of Service *</label>
+                    <select required>
+                        <option>Bike Relocation</option>
+                        <option>Household Goods</option>
+                        <option>Office Relocation</option>
+                        <option>Parcel Delivery</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Approximate Weight (kg)</label>
+                    <input type="number">
+                </div>
+
+                <div class="form-group">
+                    <label>Approximate Number of Packages</label>
+                    <input type="number">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Additional Information</label>
+                <textarea rows="4" placeholder="Enter any additional information"></textarea>
+            </div>
+
+            <button class="book-btn">BOOK NOW</button>
+
+            </div>
+            
+
+            <!-- RIGHT FEATURES -->
+            <div class="features-section">
+
+                <div class="feature-card">
+                    <div class="icon">📍</div>
+                    <h3>Pan India Service</h3>
+                    <p>We provide transportation services across all major cities and towns in India.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">⏰</div>
+                    <h3>On-Time Pickup & Delivery</h3>
+                    <p>We value your time and ensure timely pickup and delivery of your goods.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🔒</div>
+                    <h3>Safe & Secure Transport</h3>
+                    <p>Your goods are handled with care and transported securely.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🎧</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our team is available round the clock to assist you.</p>
+                </div>
+                <div class="call-card">
+                    <h3>Prefer a quick call?</h3>
+                    <p>Reach us at 📞 <strong>+91-7749893353</strong></p>
+
+                    <a href="tel:+918133910157" class="call-btn">📞 Call Now</a>
+                    <a href="https://wa.me/7749893353" class="whatsapp-btn">💬 WhatsApp</a>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </body>
+
+    </html>
+
+
+    <!-- Quick Booking From Start -->
+
+    <!-- Footer Start -->
+    <footer>
+        <section>
+            <div class="container-fluid border-top">
+                <div class="row mt-4">
+                    <div class="col-md-3">
+                        <h3>SPEEDX_24</h3>
+                        <P>Your trusted partner in logistics and transportation solutions. We deliver your packages with
+                            care, speed, and reliability.</P>
+                        <div class="icon_size">
+                            <a><i class="bi bi-instagram "></i></a>
+                            <a><i class="bi bi-facebook"></i></a>
+                            <a><i class="bi bi-twitter-x"></i></a>
+                            <a><i class="bi bi-youtube"></i></a>
+                            <a><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <h3>Quick Link</h3>
+                        <ul class="lh-lg list-unstyled ">
+                            <li><a href="index.html" class="text-decoration-none text-dark">Home</a></li>
+                            <li><a href="about.html" class="text-decoration-none text-dark">About Us</a></li>
+                            <li><a href="services.html" class="text-decoration-none text-dark">Services</a></li>
+                            <li><a href="booking.html" class="text-decoration-none text-dark">Book Now</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark">Gallery</a></li>
+                            <li><a href="contact.html" class="text-decoration-none text-dark">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h3>Services</h3>
+                        <ul>
+                            <li class="text-decoration-none text-dark">Express Delivery</li>
+                            <li class="text-decoration-none text-dark">International Shipping</li>
+                            <li class="text-decoration-none text-dark">Warehouse Solutions</li>
+                            <li class="text-decoration-none text-dark">Logistics Consulting</li>
+                            <li class="text-decoration-none text-dark">Custom Solutions</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h3>Contact Us</h3>
+                        <ul>
+                            <li class="text-decoration-none text-dark"><i
+                                    class="bi bi-geo-alt-fill">Balaswre,Basta-756022</i></li>
+                            <li class="text-decoration-none text-dark"><i class="bi bi-telephone-fill"></i> +91 7749893353
+                            </li>
+                            <li class="text-decoration-none text-dark"><i class="bi bi-telephone-fill"></i> +91 8984543353
+                            </li>
+                            <li class="text-decoration-none text-dark"><i
+                                    class="bi bi-envelope-fill"></i> speedxtransport01@gmail.com</li>
+                            <li class="text-decoration-none text-dark"><i class="bi bi-clock"></i>24/7 Customer Support
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container-fluid text-center text-white">
+                <p>&#169;
+                    <script>document.write(new Date().getFullYear());</script> SPEEDX_24 | All Rights Reserved
+                </p>
+            </div>
+        </section>
+    </footer>
+    <!-- Footer End -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
